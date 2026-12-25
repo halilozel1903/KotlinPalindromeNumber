@@ -1,4 +1,6 @@
-# Kotlin Palindrome Number 303
+# Kotlin Palindrome Number
+
+[![CI](https://github.com/halilozel1903/KotlinPalindromeNumber/actions/workflows/ci.yml/badge.svg)](https://github.com/halilozel1903/KotlinPalindromeNumber/actions/workflows/ci.yml)
 
 A small, modern Kotlin/JVM console project that prints palindrome numbers in the `100..200` range.
 
@@ -10,7 +12,7 @@ A **palindrome number** reads the same from left to right and right to left. Exa
 - Numeric palindrome detection without converting numbers to strings.
 - Reusable `isPalindromeNumber` and `palindromeNumbersIn` functions.
 - Unit tests for positive, negative, and range-based cases.
-- Gradle Wrapper updated to Gradle `9.6.0`.
+- Gradle Wrapper `9.9.4` and Kotlin `2.5.0`.
 
 ## Requirements
 
@@ -51,14 +53,14 @@ fun isPalindromeNumber(number: Int): Boolean {
     if (number < 0) return false
 
     var remaining = number
-    var reversed = 0
+    var reversed = 0L
 
     while (remaining > 0) {
         reversed = reversed * 10 + remaining % 10
         remaining /= 10
     }
 
-    return number == reversed
+    return number.toLong() == reversed
 }
 ```
 
