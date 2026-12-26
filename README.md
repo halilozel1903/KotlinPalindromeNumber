@@ -27,18 +27,7 @@ A **palindrome number** reads the same from left to right and right to left. Exa
 
 Expected output:
 
-```text
-101 is a palindrome number
-111 is a palindrome number
-121 is a palindrome number
-131 is a palindrome number
-141 is a palindrome number
-151 is a palindrome number
-161 is a palindrome number
-171 is a palindrome number
-181 is a palindrome number
-191 is a palindrome number
-```
+<img src="docs/screenshots/output.png" width="562" alt="Terminal with the output of ./gradlew -q run">
 
 ## Test
 
